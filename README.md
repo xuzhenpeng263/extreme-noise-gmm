@@ -304,7 +304,7 @@ https://github.com/xuzhenpeng263/extreme-noise-gmm
 你也可以在论文中用类似的描述：
 
 > 我们的极端噪声下生成式基线实现参考了开源仓库
-> [https://github.com/xuzhenpeng263/extreme-noise-gm]
+> [https://github.com/xuzhenpeng263/extreme-noise-gmm]
 > 其中包含 V66–V75 多个 PCA/DCT + GMM 变体。
 
 ---
